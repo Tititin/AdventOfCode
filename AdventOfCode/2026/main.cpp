@@ -2,8 +2,8 @@
 
 int main()
 {
-	dayOne();		// DONE
-	//dayTwo();		// NOT STARTED
+	//dayOne();		// DONE
+	//dayTwo();		// DONE
 	//dayThree();		// NOT STARTED
 	//dayFour();		// NOT STARTED
 	//dayFive();		// NOT STARTED
