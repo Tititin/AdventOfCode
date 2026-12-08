@@ -5,11 +5,11 @@ int main()
 	//dayOne();			// DONE
 	//dayTwo();			// DONE
 	//dayThree();		// DONE
-	//dayFour();		// NOT STARTED
+	//dayFour();		// DONE
 	//dayFive();		// NOT STARTED
 	//daySix();			// NOT STARTED
 	//daySeven();		// NOT STARTED
-	//dayEleven();		// NOT STARTED
+	//dayEight(true);		// PART ONE DONE
 	//dayNine();		// NOT STARTED
 	//dayTen();			// NOT STARTED
 	//dayEleven();		// NOT STARTED
